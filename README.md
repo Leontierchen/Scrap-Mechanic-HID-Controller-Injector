@@ -8,6 +8,12 @@
 
 **Nutze nahezu jedes USB-HID-Gerät, Lenkrad, Joystick, Gamepad, Saitek Side Panel oder deine 3Dconnexion SpaceMouse direkt in *Scrap Mechanic* – ohne Input-Lag!**
 
+> [!IMPORTANT]
+> **Benötigte Steam-Workshop-Mod:** Diese App funktioniert nur zusammen mit der **[HID Controller Injector Mod im Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848141078)**.
+
+[![Direkt-Download (Windows)](https://img.shields.io/badge/Download-Windows%20App%20(Latest)-00a8cc?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Leontierchen/Scrap-Mechanic-HID-Controller-Injector/releases/latest/download/DEIN_ASSET_NAME.exe)
+[![Steam Workshop Mod](https://img.shields.io/badge/Steam%20Workshop-Mod%20abonnieren-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3848141078)
+
 ## 📖 Was ist der HID Controller Injector?
 
 Standardmäßig bietet *Scrap Mechanic* nur stark eingeschränkte Controller-Unterstützung. Mit dem **Scrap Mechanic HID Controller Injector** verbindest du beliebig viele Eingabegeräte gleichzeitig mit deiner Mod-Welt:
