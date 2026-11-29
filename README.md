@@ -1,5 +1,11 @@
 # 🎮 Scrap Mechanic HID Controller Injector
 
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)](https://github.com/Leontierchen/Any-Controller-to-json-Readout)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![UI](https://img.shields.io/badge/GUI-PyQt6-41CD52?logo=qt&logoColor=white)](https://pypi.org/project/PyQt6/)
+[![SDL_GameControllerDB](https://img.shields.io/badge/Mappings-SDL__GameControllerDB-00D2FF)](https://github.com/mdqinc/SDL_GameControllerDB)
+[![Releases](https://img.shields.io/github/v/release/Leontierchen/Any-Controller-to-json-Readout?color=00a8cc&label=Release)](https://github.com/Leontierchen/Any-Controller-to-json-Readout/releases)
+
 **Nutze nahezu jedes USB-HID-Gerät, Lenkrad, Joystick, Gamepad, Saitek Side Panel oder deine 3Dconnexion SpaceMouse direkt in *Scrap Mechanic* – ohne Input-Lag!**
 
 ## 📖 Was ist der HID Controller Injector?
