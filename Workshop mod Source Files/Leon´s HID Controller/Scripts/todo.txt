@@ -1,0 +1,3 @@
+TODO
+
+slider im Piston Modus erreicht nie richtig den wert, der ausgegeben wird. lösung: echte Output value, auch bei hold Position und Default value durch pMax. Beim bearing Modus genau dasselbe

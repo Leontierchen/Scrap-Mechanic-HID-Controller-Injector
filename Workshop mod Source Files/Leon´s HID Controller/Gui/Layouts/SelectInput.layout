@@ -1,0 +1,210 @@
+<MyGUI type="Layout" version="3.2.0">
+	<Widget type="Widget" skin="BeaconBG" name="MainPanel" position_real="0.15885416666666666 0.0787037037037037 0.6796875 0.7777777777777778">
+		<Widget type="TextBox" skin="TextBox" name="TitleText" position_real="0.029885057471264367 0.02023809523809524 0.939463601532567 0.05714285714285714">
+			<Property key="Caption" value="Input Zuweisung: Controller &amp; Kanäle" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_Header" />
+			<Property key="TextColour" value="1.0 0.81 0.2" />
+			<Property key="FontHeight" value="40" />
+			<Property key="TextShadow" value="true" />
+			<Property key="TextShadowColour" value="#000000" />
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="StatusText" position_real="0.029885057471264367 0.08452380952380953 0.939463601532567 0.03571428571428571">
+			<Property key="Caption" value="Aktiv: Kein Controller" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_ButtonSmallBold" />
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="LeftHeader" position_real="0.029885057471264367 0.1380952380952381 0.3593869731800766 0.03571428571428571">
+			<Property key="Caption" value="1. Controller wählen" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_ButtonSmallBold" />
+			<Property key="TextColour" value="#FFCF33" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot0" position_real="0.029885057471264367 0.1869047619047619 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel0" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot1" position_real="0.029885057471264367 0.2488095238095238 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel1" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot2" position_real="0.029885057471264367 0.3107142857142857 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel2" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot3" position_real="0.029885057471264367 0.3726190476190476 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel3" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot4" position_real="0.029885057471264367 0.43452380952380953 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel4" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlSlot5" position_real="0.029885057471264367 0.49642857142857144 0.3593869731800766 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="CtrlLabel5" position_real="0.03624733475479744 0.021739130434782608 0.9189765458422174 0.8913043478260869">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlPrevBtn" position_real="0.14942528735632185 0.5595238095238095 0.04980842911877394 0.05357142857142857">
+			<Widget type="TextBox" skin="TextBox" name="CtrlPrevLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="&lt;" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="CtrlNextBtn" position_real="0.21839080459770116 0.5595238095238095 0.04980842911877394 0.05357142857142857">
+			<Widget type="TextBox" skin="TextBox" name="CtrlNextLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="&gt;" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="InputModeBtn" position_real="0.029885057471264367 0.736904761904762 0.3593869731800766 0.06547619047619048">
+			<Widget type="TextBox" skin="TextBox" name="InputModeLbl" position_real="0 0 1 1.018181818181818">
+				<Property key="Caption" value="Modus: Einzel-Kanal" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="DualHintText" position_real="0.029885057471264367 0.6452380952380953 0.3593869731800766 0.07976190476190476">
+			<Property key="Caption" value="Klicke rechts auf einen Kanal" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_TextSmall" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="DisableBtn" position_real="0.21379310344827587 0.8154761904761905 0.16934865900383142 0.06547619047619048">
+			<Widget type="TextBox" skin="TextBox" name="DisableLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Deaktivieren (Aus)" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="RefreshBtn" position_real="0.034482758620689655 0.8154761904761905 0.16934865900383142 0.06547619047619048">
+			<Widget type="TextBox" skin="TextBox" name="RefreshLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Aktualisieren" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="RightHeader" position_real="0.4191570881226054 0.1380952380952381 0.5486590038314176 0.03571428571428571">
+			<Property key="Caption" value="2. Live-Kanäle (Achsen &amp; Buttons)" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_ButtonSmallBold" />
+			<Property key="TextColour" value="#FFCF33" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot0" position_real="0.4191570881226054 0.1869047619047619 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel0" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot1" position_real="0.4191570881226054 0.2488095238095238 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel1" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot2" position_real="0.4191570881226054 0.3107142857142857 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel2" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot3" position_real="0.4191570881226054 0.37142857142857144 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel3" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot4" position_real="0.4191570881226054 0.43333333333333335 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel4" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot5" position_real="0.4191570881226054 0.49523809523809526 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel5" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot6" position_real="0.4191570881226054 0.555952380952381 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel6" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot7" position_real="0.4191570881226054 0.6178571428571429 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel7" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot8" position_real="0.4191570881226054 0.6797619047619048 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel8" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ChanSlot9" position_real="0.4191570881226054 0.7416666666666667 0.5486590038314176 0.05476190476190476">
+			<Widget type="TextBox" skin="TextBox" name="ChanLabel9" position_real="0.027932960893854747 0.021739130434782608 0.9385474860335196 0.8913043478260869">
+				<Property key="TextAlign" value="Left VCenter" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="NeedKey" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="PrevBtn" position_real="0.6038314176245211 0.8142857142857143 0.044444444444444446 0.05952380952380952">
+			<Widget type="TextBox" skin="TextBox" name="PrevLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="&lt;" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="PageText" position_real="0.6551724137931034 0.8095238095238095 0.07586206896551724 0.07023809523809524">
+			<Property key="Caption" value="1 / 1" />
+			<Property key="TextAlign" value="Center" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="NextBtn" position_real="0.7394636015325671 0.8142857142857143 0.044444444444444446 0.05952380952380952">
+			<Widget type="TextBox" skin="TextBox" name="NextLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="&gt;" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="StyledButtonLarge" name="CloseBtn" position_real="0.3524904214559387 0.8928571428571429 0.31417624521072796 0.07738095238095238">
+			<Widget type="TextBox" skin="TextBox" name="CloseLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Speichern &amp; Schließen" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="FontName" value="SM_ButtonSmallBold" />
+				<Property key="TextColour" value="#674F1D" />
+				<Property key="FontHeight" value="25" />
+			</Widget>
+		</Widget>
+	</Widget>
+</MyGUI>

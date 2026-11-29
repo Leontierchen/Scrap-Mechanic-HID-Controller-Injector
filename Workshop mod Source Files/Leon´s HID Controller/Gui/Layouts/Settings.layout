@@ -1,0 +1,236 @@
+<MyGUI type="Layout" version="3.2.0">
+	<Widget type="Widget" skin="BeaconBG" name="MainPanel" position_real="0.25 0.0787037037037037 0.5 0.7203703703703703">
+		<Widget type="TextBox" skin="TextBox" name="TitleText" position_real="0.05 0.021850899742930592 0.8979166666666667 0.05141388174807198">
+			<Property key="Caption" value="Controller Einstellungen" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_Header" />
+			<Property key="TextColour" value="1.0 0.81 0.2" />
+			<Property key="TextShadow" value="true" />
+			<Property key="TextShadowColour" value="#4F4F4F" />
+			<Property key="FontHeight" value="40" />
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="LiveOutputText" position_real="0.05 0.07969151670951156 0.8979166666666667 0.037275064267352186">
+			<Property key="Caption" value="Live-Ausgang: +0.000" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="FontName" value="SM_ButtonSmallBold" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="BearingModeBtn" position_real="0.05 0.13367609254498714 0.42916666666666664 0.06298200514138817">
+			<Widget type="TextBox" skin="TextBox" name="BearingModeLbl" position_real="0 0 1 1">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="InvertBtn" position_real="0.5197916666666667 0.13367609254498714 0.42916666666666664 0.06298200514138817">
+			<Widget type="TextBox" skin="TextBox" name="InvertLbl" position_real="0 0 1 1">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="MultLabel" position_real="0.05 0.2159383033419023 0.4197916666666667 0.05141388174807198">
+			<Property key="Caption" value="Ausgangs-Speed: 1.0x" />
+			<Property key="TextAlign" value="Left VCenter" />
+		</Widget>
+		<Widget type="EditBox" skin="EditBoxEmpty" name="MultEdit" position_real="0.5260416666666666 0.2159383033419023 0.08854166666666667 0.05141388174807198">
+			<Property key="Caption" value="1.0" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="ReadOnly" value="false" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MultDownBtn" position_real="0.6302083333333334 0.2159383033419023 0.1 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MultDownLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MultResetBtn" position_real="0.7385416666666667 0.2159383033419023 0.1 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MultResetLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="res" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MultUpBtn" position_real="0.8489583333333334 0.2159383033419023 0.1 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MultUpLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="OffsetLabel" position_real="0.05 0.2866323907455013 0.43020833333333336 0.05141388174807198">
+			<Property key="Caption" value="Offset: +0° [-90°..+90°]" />
+			<Property key="TextAlign" value="Left VCenter" />
+		</Widget>
+		<Widget type="EditBox" skin="EditBoxEmpty" name="OffsetEdit" position_real="0.5260416666666666 0.2866323907455013 0.08854166666666667 0.05141388174807198">
+			<Property key="Caption" value="0" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="ReadOnly" value="false" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="OffDec5Btn" position_real="0.625 0.2866323907455013 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="OffDec5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="OffDec1Btn" position_real="0.70625 0.2866323907455013 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="OffDec1Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="OffInc1Btn" position_real="0.7875 0.2866323907455013 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="OffInc1Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="OffInc5Btn" position_real="0.8677083333333333 0.2866323907455013 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="OffInc5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="LimitToggleBtn" position_real="0.05 0.3560411311053985 0.8979166666666667 0.056555269922879174">
+			<Widget type="TextBox" skin="TextBox" name="LimitToggleLbl" position_real="0 0 1 1">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="MinAngleLabel" position_real="0.05 0.43444730077120824 0.43020833333333336 0.05141388174807198">
+			<Property key="Caption" value="Winkel Min: -90°" />
+			<Property key="TextAlign" value="Left VCenter" />
+		</Widget>
+		<Widget type="EditBox" skin="EditBoxEmpty" name="MinAngleEdit" position_real="0.5260416666666666 0.43444730077120824 0.08854166666666667 0.05141388174807198">
+			<Property key="Caption" value="-90" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="ReadOnly" value="false" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MinAngDec5Btn" position_real="0.625 0.43444730077120824 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MinAngDec5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MinAngDownBtn" position_real="0.70625 0.43444730077120824 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MinAngDownLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MinAngUpBtn" position_real="0.7875 0.43444730077120824 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MinAngUpLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MinAngInc5Btn" position_real="0.8677083333333333 0.43444730077120824 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MinAngInc5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="MaxAngleLabel" position_real="0.05 0.5038560411311054 0.43020833333333336 0.05141388174807198">
+			<Property key="Caption" value="Winkel Max: +90°" />
+			<Property key="TextAlign" value="Left VCenter" />
+		</Widget>
+		<Widget type="EditBox" skin="EditBoxEmpty" name="MaxAngleEdit" position_real="0.5260416666666666 0.5038560411311054 0.08854166666666667 0.05141388174807198">
+			<Property key="Caption" value="90" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="ReadOnly" value="false" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MaxAngDec5Btn" position_real="0.625 0.5038560411311054 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MaxAngDec5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MaxAngDownBtn" position_real="0.70625 0.5038560411311054 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MaxAngDownLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MaxAngUpBtn" position_real="0.7875 0.5038560411311054 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MaxAngUpLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+1" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="MaxAngInc5Btn" position_real="0.8677083333333333 0.5038560411311054 0.075 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="MaxAngInc5Lbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+5" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="SmoothModeBtn" position_real="0.05 0.5745501285347043 0.8979166666666667 0.056555269922879174">
+			<Widget type="TextBox" skin="TextBox" name="SmoothModeLbl" position_real="0 0 1 1">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="TextBox" skin="TextBox" name="SmoothSpeedLabel" position_real="0.052083333333333336 0.6491002570694088 0.421875 0.05141388174807198">
+			<Property key="Caption" value="Smoothing-Speed: 1.0x" />
+			<Property key="TextAlign" value="Left VCenter" />
+		</Widget>
+		<Widget type="EditBox" skin="EditBoxEmpty" name="SmoothSpeedEdit" position_real="0.5260416666666666 0.6503856041131105 0.08854166666666667 0.05141388174807198">
+			<Property key="Caption" value="1.0" />
+			<Property key="TextAlign" value="Center" />
+			<Property key="ReadOnly" value="false" />
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="SmoothDownBtn" position_real="0.7291666666666666 0.6503856041131105 0.10416666666666667 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="SmoothDownLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="-" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="SmoothUpBtn" position_real="0.84375 0.6503856041131105 0.10416666666666667 0.05141388174807198">
+			<Widget type="TextBox" skin="TextBox" name="SmoothUpLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="+" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ReturnModeBtn" position_real="0.05 0.7210796915167095 0.8979166666666667 0.056555269922879174">
+			<Widget type="TextBox" skin="TextBox" name="ReturnModeLbl" position_real="0 0 1 1">
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="LangBtn" position_real="0.05 0.7969151670951157 0.8979166666666667 0.056555269922879174">
+			<Widget type="TextBox" skin="TextBox" name="LangLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Sprache: AUTO" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="SecondaryButton" name="ResetAllBtn" position_real="0.05 0.890745501285347 0.42916666666666664 0.07455012853470437">
+			<Widget type="TextBox" skin="TextBox" name="ResetAllLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Standardwerte" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+			</Widget>
+		</Widget>
+		<Widget type="Button" skin="StyledButtonLarge" name="CloseBtn" position_real="0.5197916666666667 0.890745501285347 0.42916666666666664 0.07455012853470437">
+			<Widget type="TextBox" skin="TextBox" name="CloseLbl" position_real="0 0 1 1">
+				<Property key="Caption" value="Speichern &amp; Schließen" />
+				<Property key="TextAlign" value="Center" />
+				<Property key="NeedMouse" value="false" />
+				<Property key="FontName" value="SM_ButtonSmallBold" />
+				<Property key="TextColour" value="#674F1D" />
+				<Property key="FontHeight" value="25" />
+			</Widget>
+		</Widget>
+	</Widget>
+</MyGUI>

@@ -1,0 +1,62 @@
+{
+	"partList" : [
+		{
+			"uuid" : "01fd92f6-ea85-4176-8194-1a432e15249c",
+			"name" : "HID Controller input",
+			"renderable": {
+				"lodList": [
+					{
+						"maxViewDistance": 1000.0,
+						"mesh": "$CONTENT_DATA/Objects/Mesh/obj_hid_controller.fbx",
+						"subMeshMap": {
+							"controller": {
+								"material": "DifAsgNor",
+								"textureList": [
+									"$CONTENT_DATA/Objects/Textures/obj_hid_controller_dif.tga",
+									"$CONTENT_DATA/Objects/Textures/obj_hid_controller_asg.tga",
+									"$CONTENT_DATA/Objects/Textures/obj_hid_controller_nor.tga"
+								]
+							},
+							"display": {
+								"material": "UVAnimDifAsgNor",
+								"custom": {
+								  "uv0": {
+									"u": 0.125,
+									"v": 0.125
+								  }
+								},
+								"textureList": [
+								  "$CONTENT_DATA/Objects/Textures/controller_display_atlas_dif.tga",
+								  "$CONTENT_DATA/Objects/Textures/controller_display_atlas_asg.tga",
+								  "$CONTENT_DATA/Objects/Textures/controller_display_atlas_nor.tga"
+								]
+							}
+						}
+					}
+				]
+			},
+			"color" : "df7f01",
+			"box" : 
+			{
+				"x" : 2,
+				"y" : 1,
+				"z" : 1
+			},
+			"scripted" : {
+				"filename" : "$CONTENT_DATA/Scripts/hid_controller.lua",
+				"classname" : "HIDController"
+			},
+			"rotationSet" : "PropYZ",
+			"stackSize" : 5,
+			"physicsMaterial" : "Plastic",
+			"ratings" : 
+			{
+				"buoyancy" : 2,
+				"density" : 3,
+				"durability" : 7,
+				"friction" : 5
+			},
+			"flammable" : false
+		}
+	]
+}
