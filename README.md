@@ -11,7 +11,7 @@
 > [!IMPORTANT]
 > **Benötigte Steam-Workshop-Mod:** Diese App funktioniert nur zusammen mit der **[HID Controller Injector Mod im Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848141078)**.
 
-[![Direkt-Download (Windows)](https://img.shields.io/badge/Download-Windows%20App%20(Latest)-00a8cc?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Leontierchen/Scrap-Mechanic-HID-Controller-Injector/releases/latest/download/DEIN_ASSET_NAME.exe)
+[![Direkt-Download (Windows)](https://img.shields.io/badge/Download-Windows%20App%20(Latest)-00a8cc?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Leontierchen/Scrap-Mechanic-HID-Controller-Injector/releases/download/v1.0/Scrap-Mechanic-HID-Controller-Injector_v1.0.zip)
 [![Steam Workshop Mod](https://img.shields.io/badge/Steam%20Workshop-Mod%20abonnieren-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3848141078)
 
 ## 📖 Was ist der HID Controller Injector?
